@@ -266,7 +266,7 @@ function plan({ version: wanted, since, components: chosen, summary, output }) {
 
 
   const rows = [];
-  const next = { ...current };
+  const next = Object.fromEntries(Object.keys(components).map((name) => [name, current[name]]));
   for (const [name, component] of Object.entries(components)) {
     let reason;
     if (explicit) {
