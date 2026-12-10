@@ -17,8 +17,8 @@ namespace TournamentAssistantShared
         public const int PLUGIN_VERSION_CODE = 1610;
         public const string WEBSOCKET_VERSION = "1.6.0";
         public const int WEBSOCKET_VERSION_CODE = 1600;
-        public const string TAUI_VERSION = "1.6.1";
-        public const int TAUI_VERSION_CODE = 1610;
+        public const string TAUI_VERSION = "1.6.2";
+        public const int TAUI_VERSION_CODE = 1620;
         public const string SERVER_VERSION = "1.6.1";
         public const int SERVER_VERSION_CODE = 1610;
         public const string MASTER_SERVER = "server.tournamentassistant.net";
