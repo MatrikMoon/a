@@ -13,14 +13,14 @@ namespace TournamentAssistantShared
     public static class Constants
     {
         public const string NAME = "TournamentAssistant";
-        public const string PLUGIN_VERSION = "1.6.0";
-        public const int PLUGIN_VERSION_CODE = 1600;
+        public const string PLUGIN_VERSION = "1.6.1";
+        public const int PLUGIN_VERSION_CODE = 1610;
         public const string WEBSOCKET_VERSION = "1.6.0";
         public const int WEBSOCKET_VERSION_CODE = 1600;
-        public const string TAUI_VERSION = "1.6.0";
-        public const int TAUI_VERSION_CODE = 1600;
-        public const string SERVER_VERSION = "1.6.0";
-        public const int SERVER_VERSION_CODE = 1600;
+        public const string TAUI_VERSION = "1.6.1";
+        public const int TAUI_VERSION_CODE = 1610;
+        public const string SERVER_VERSION = "1.6.1";
+        public const int SERVER_VERSION_CODE = 1610;
         public const string MASTER_SERVER = "server.tournamentassistant.net";
         // Everything is on one public port now (the reverse proxy terminates TLS): the websocket (wss://host/),
         // the REST API (/api), /live, /swagger and oauth all share it. build-deployment.ps1 stamps the real port.

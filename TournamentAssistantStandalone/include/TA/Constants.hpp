@@ -10,7 +10,7 @@ namespace TA {
     // stamps the real host and port for a given deployment.
     constexpr int kServerWebsocketPort = 443;
     constexpr int kMasterApiPort = 443;
-    constexpr int kClientVersion = 1600;
+    constexpr int kClientVersion = 1610;
     constexpr const char* kBeatKhanaDeviceCodeUrl = "https://api.beatkhana.com/game/otp";
     constexpr const char* kBeatKhanaDeviceCodePollUrl = "https://api.beatkhana.com/game/otp/poll";
     constexpr const char* kBeatKhanaTokenPath = "/sdcard/ModData/com.beatgames.beatsaber/Mods/TournamentAssistant/beatkhana_DO_NOT_SHARE.scary";
