@@ -44,6 +44,7 @@ jobs:
       - name: Write release versions
         if: ${{ inputs.versions }}
         shell: bash
+        working-directory: ${{ github.workspace }}
         env:
           VERSIONS: ${{ inputs.versions }}
         run: node .github/scripts/versions.mjs stamp --set "$VERSIONS"
